@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Projects | Ayuba Abdulfattah Aremu</title>
+    <meta name="description" content="Data analysis projects in healthcare, e-commerce, logistics, finance, public health and retail, with interactive dashboards." />
+    <meta name="author" content="Ayuba Abdulfattah Aremu" />
+    <meta name="theme-color" content="#f6f5f1" />
+
+    <!-- What LinkedIn and WhatsApp show when you share the link.
+         Put your web address in front of images/og.png, for example https://your-site.vercel.app/images/og.png -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Projects | Ayuba Abdulfattah Aremu" />
+    <meta property="og:description" content="Data analysis projects in healthcare, e-commerce, logistics, finance, public health and retail, with interactive dashboards." />
+    <meta property="og:image" content="images/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      // Use the saved light or dark theme before the page is drawn, so that it never flashes.
+      document.documentElement.classList.add('js')
+      try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}
+    </script>
+  </head>
+
+  <body data-page="projects">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- The menu at the top. It is the same on every page, so its code is in js/layout.js -->
+    <header id="site-header" class="site-header"></header>
+    <script src="data/profile.js"></script>
+    <script src="js/icons.js"></script>
+    <script src="js/layout.js"></script>
+
+    <main id="main" class="projects-main">
+      <header class="shell projects-header">
+        <h1 class="monument" data-rise>Projects</h1>
+        <p class="lead soft">Each one starts with a business question and ends with a recommendation. In between is a dashboard you can take apart.</p>
+      </header>
+
+      <!-- The filter buttons and the projects are built from data/projects.js by js/projects-page.js -->
+      <div class="projects-bar">
+        <div class="shell projects-bar-inner">
+          <div class="scroll-row" id="project-filters" role="group" aria-label="Filter projects by type"></div>
+          <div class="view-buttons" id="project-views" role="group" aria-label="Choose a view">
+            <button type="button" class="icon-btn" data-view="grid" aria-pressed="true" aria-label="Show as charts" title="Show as charts"><span data-icon="grid"></span></button>
+            <button type="button" class="icon-btn" data-view="list" aria-pressed="false" aria-label="Show as a list" title="Show as a list"><span data-icon="list"></span></button>
+          </div>
+        </div>
+      </div>
+      <p class="sr-only" id="project-count" aria-live="polite"></p>
+      <div class="shell projects-body" id="project-list"></div>
+    </main>
+
+    <!-- The footer. Its code is in js/layout.js too -->
+    <footer id="site-footer" class="site-footer"></footer>
+
+    <script src="js/helpers.js"></script>
+    <script src="data/projects.js"></script>
+    <script src="js/scrub-chart.js"></script>
+    <script src="js/projects-page.js"></script>
+  </body>
+</html>

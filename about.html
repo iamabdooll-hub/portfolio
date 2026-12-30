@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About | Ayuba Abdulfattah Aremu</title>
+    <meta name="description" content="About Ayuba Abdulfattah Aremu, a data analyst in Abuja, Nigeria: background, tools and approach to data quality." />
+    <meta name="author" content="Ayuba Abdulfattah Aremu" />
+    <meta name="theme-color" content="#f6f5f1" />
+
+    <!-- What LinkedIn and WhatsApp show when you share the link.
+         Put your web address in front of images/og.png, for example https://your-site.vercel.app/images/og.png -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="About | Ayuba Abdulfattah Aremu" />
+    <meta property="og:description" content="About Ayuba Abdulfattah Aremu, a data analyst in Abuja, Nigeria: background, tools and approach to data quality." />
+    <meta property="og:image" content="images/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      // Use the saved light or dark theme before the page is drawn, so that it never flashes.
+      document.documentElement.classList.add('js')
+      try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}
+    </script>
+  </head>
+
+  <body data-page="about">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- The menu at the top. It is the same on every page, so its code is in js/layout.js -->
+    <header id="site-header" class="site-header"></header>
+    <script src="data/profile.js"></script>
+    <script src="js/icons.js"></script>
+    <script src="js/layout.js"></script>
+
+    <main id="main">
+      <!-- INTRODUCTION -->
+      <header class="shell about-header">
+        <div class="about-top">
+          <div class="about-words">
+            <h1 class="monument" data-rise>About</h1>
+            <p class="headline">I turn messy records into numbers people can act on.</p>
+          </div>
+          <!-- To change your photo, replace images/portrait.jpg with a square picture. -->
+          <img class="portrait" src="images/portrait.jpg" alt="Portrait of Ayuba Abdulfattah Aremu" width="794" height="794" />
+        </div>
+        <div class="about-text">
+          <p>My background is in monitoring and evaluation. I have worked on TB/HIV and neglected tropical disease programmes, collecting and validating data, checking its quality, tracking performance against targets and reporting what the numbers showed.</p>
+          <p>I am now applying the same skills more widely. The datasets change from one sector to the next. Defining the question, cleaning the data, finding the gap and explaining it clearly do not.</p>
+          <div><a class="btn btn-solid" data-resume download><span data-icon="download"></span> Download resume</a></div>
+        </div>
+      </header>
+
+      <!-- EXPERIENCE. To add a job, copy everything from <li> to </li>, paste it at the top of the list and change the words. -->
+      <section class="shell section" id="experience">
+        <h2 class="headline">Where I’ve worked</h2>
+        <ul class="history">
+          <li>
+            <p class="history-date">October 2025 – Present</p>
+            <div>
+              <h3 class="title">Monitoring and Evaluation Officer</h3>
+              <p class="history-place">Association for Reproductive and Family Health (ARFH)</p>
+              <ul class="bullets">
+                <li>Support data quality assessments and routine monitoring across a multi-state TB/HIV programme.</li>
+                <li>Analyse programme data, identify reporting gaps and support data-driven performance improvement.</li>
+                <li>Support facility-level data validation, reporting and performance tracking.</li>
+                <li>Work with programme teams and stakeholders to improve data quality, reporting accuracy and utilisation.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <p class="history-date">January 2025 – October 2025</p>
+            <div>
+              <h3 class="title">Monitoring, Evaluation and Learning Officer</h3>
+              <p class="history-place">INGRA</p>
+              <ul class="bullets">
+                <li>Supported monitoring and evaluation activities for TB/HIV interventions.</li>
+                <li>Analysed programme records and identified data inconsistencies.</li>
+                <li>Developed and improved data collection and monitoring tools.</li>
+                <li>Supported routine reporting, data validation and field-level performance tracking.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <p class="history-date">January 2024 – December 2024</p>
+            <div>
+              <h3 class="title">Programme Officer, HIV Anti-Stigma Project</h3>
+              <p class="history-place">INGRA</p>
+              <ul class="bullets">
+                <li>Supported community engagement, stakeholder coordination and HIV anti-stigma activities.</li>
+                <li>Contributed to monitoring project activities and documenting programme outcomes.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <p class="history-date">July 2024</p>
+            <div>
+              <h3 class="title">Field Data Observer</h3>
+              <p class="history-place">Sightsavers Nigeria</p>
+              <ul class="bullets">
+                <li>Supported field data collection and monitoring activities for a neglected tropical diseases programme.</li>
+                <li>Used digital data collection tools across multiple communities.</li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- EDUCATION. Certificates and training can go here too, in the same format. -->
+      <section class="shell section section-next" id="education">
+        <h2 class="headline">Education</h2>
+        <ul class="history">
+          <li>
+            <p class="history-date">In view</p>
+            <div>
+              <h3 class="title">Master of Public Health (MPH), Field Epidemiology</h3>
+              <p class="history-place">University of Ibadan, Nigeria</p>
+            </div>
+          </li>
+          <li>
+            <p class="history-date">2023</p>
+            <div>
+              <h3 class="title">Bachelor of Science (BSc), Anatomy</h3>
+              <p class="history-place">University of Ilorin, Nigeria</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- THE TABLE EXERCISE. Its records are in data/cleaning.js -->
+      <section class="band-sand section">
+        <div class="shell">
+          <h2 class="headline">Can you trust this table?</h2>
+          <p class="lead clean-lead">I ask that before anything else. Try it: clean these records the way I would.</p>
+          <div class="clean-card" id="clean-table"></div>
+        </div>
+      </section>
+
+      <!-- SKILLS AND TOOLS -->
+      <section class="shell section" id="skills">
+        <h2 class="headline">What I work with</h2>
+        <div class="skill-level">
+          <h3 class="title">Skills</h3>
+          <ul class="ability-list">
+            <li>Data validation and quality assurance</li>
+            <li>Data management and reporting</li>
+            <li>Performance monitoring</li>
+            <li>Analytical reporting</li>
+            <li>Dashboard and reporting support</li>
+            <li>Stakeholder engagement</li>
+          </ul>
+        </div>
+
+        <!-- Tools. Move a line to another level to change its size. data-type must match one of the buttons. -->
+        <h3 class="title tools-title">Tools</h3>
+        <div class="skill-buttons" role="group" aria-label="Highlight a type of skill">
+          <button type="button" class="pill" aria-pressed="false">Data analysis</button>
+          <button type="button" class="pill" aria-pressed="false">Business intelligence</button>
+          <button type="button" class="pill" aria-pressed="false">Database and programming</button>
+          <button type="button" class="pill" aria-pressed="false">Statistical analysis</button>
+          <button type="button" class="pill" aria-pressed="false">Data collection and management</button>
+        </div>
+        <div class="skill-wall">
+          <section class="skill-level">
+            <div><h3>Intermediate</h3><p class="soft">Comfortable with everyday analysis</p></div>
+            <ul class="skill-list skill-list-large">
+              <li data-type="Data analysis">Microsoft Excel</li>
+              <li data-type="Data analysis">Power Query</li>
+              <li data-type="Business intelligence">Microsoft Power BI</li>
+            </ul>
+          </section>
+          <section class="skill-level">
+            <div><h3>Working knowledge</h3><p class="soft">Able to use it for defined tasks</p></div>
+            <ul class="skill-list skill-list-medium">
+              <li data-type="Data analysis">Power Pivot</li>
+              <li data-type="Data analysis">Google Sheets</li>
+              <li data-type="Data collection and management">KoboToolbox and KoboCollect</li>
+              <li data-type="Data collection and management">ODK</li>
+              <li data-type="Data collection and management">DHIS2</li>
+              <li data-type="Data collection and management">NDARS</li>
+            </ul>
+          </section>
+          <section class="skill-level">
+            <div><h3>Beginner</h3><p class="soft">Learning and practising</p></div>
+            <ul class="skill-list skill-list-small">
+              <li data-type="Business intelligence">Tableau</li>
+              <li data-type="Database and programming">SQL</li>
+              <li data-type="Database and programming">Python</li>
+              <li data-type="Statistical analysis">SPSS</li>
+              <li data-type="Statistical analysis">STATA</li>
+            </ul>
+          </section>
+        </div>
+      </section>
+
+      <!-- SECTORS -->
+      <section class="band-teal section">
+        <div class="shell">
+          <h2 class="headline">Where I want to use it</h2>
+          <ul class="sectors">
+            <li>Healthcare and health analytics</li>
+            <li>E-commerce and digital businesses</li>
+            <li>Supply chain and logistics</li>
+            <li>Finance and business performance</li>
+            <li>Retail and consumer analytics</li>
+            <li>Public health and development</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- RESUME -->
+      <section class="shell resume-strip">
+        <h2 class="title">Prefer it all on one page? Download my resume.</h2>
+        <a class="btn" data-resume download><span data-icon="download"></span> Download resume</a>
+      </section>
+    </main>
+
+    <!-- The footer. Its code is in js/layout.js too -->
+    <footer id="site-footer" class="site-footer"></footer>
+
+    <script src="js/helpers.js"></script>
+    <script src="data/cleaning.js"></script>
+    <script src="js/about.js"></script>
+  </body>
+</html>

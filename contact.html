@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | Ayuba Abdulfattah Aremu</title>
+    <meta name="description" content="Contact Ayuba Abdulfattah Aremu about data analyst, business intelligence, reporting and data quality roles." />
+    <meta name="author" content="Ayuba Abdulfattah Aremu" />
+    <meta name="theme-color" content="#f6f5f1" />
+
+    <!-- What LinkedIn and WhatsApp show when you share the link.
+         Put your web address in front of images/og.png, for example https://your-site.vercel.app/images/og.png -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Contact | Ayuba Abdulfattah Aremu" />
+    <meta property="og:description" content="Contact Ayuba Abdulfattah Aremu about data analyst, business intelligence, reporting and data quality roles." />
+    <meta property="og:image" content="images/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      // Use the saved light or dark theme before the page is drawn, so that it never flashes.
+      document.documentElement.classList.add('js')
+      try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}
+    </script>
+  </head>
+
+  <body data-page="contact">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- The menu at the top. It is the same on every page, so its code is in js/layout.js -->
+    <header id="site-header" class="site-header"></header>
+    <script src="data/profile.js"></script>
+    <script src="js/icons.js"></script>
+    <script src="js/layout.js"></script>
+
+    <main id="main">
+      <header class="shell contact-header">
+        <h1 class="monument" data-rise>Say hello</h1>
+        <div>
+          <!-- Your email address comes from data/profile.js -->
+          <button type="button" class="copy-email" id="copy-email">
+            <span class="copy-address" data-profile="email"></span>
+            <span class="copy-note" aria-live="polite">Click to copy</span>
+          </button>
+          <div class="contact-row">
+            <p><span data-profile="location"></span>, where it is <span id="local-time"></span> now</p>
+            <ul class="profile-links" data-profile-links></ul>
+            <a class="btn" data-resume download><span data-icon="download"></span> Download resume</a>
+          </div>
+        </div>
+      </header>
+
+      <section class="shell contact-form-section">
+        <div class="contact-grid">
+          <div>
+            <h2 class="title">Or fill in the blanks</h2>
+            <p class="soft">I am open to data analyst, business intelligence, reporting and data quality roles, including remote work.</p>
+          </div>
+
+          <form id="contact-form" class="contact-form" novalidate>
+            <p>
+              Hello <span data-profile="nickname"></span>, my name is
+              <input class="blank blank-name" name="name" autocomplete="name" aria-label="Your name" placeholder="your name" />
+              and I would like to talk about
+            </p>
+            <div class="topics" id="topics" role="group" aria-label="What you want to talk about">
+              <button type="button" class="pill" aria-pressed="true">a job opening</button>
+              <button type="button" class="pill" aria-pressed="false">a project</button>
+              <button type="button" class="pill" aria-pressed="false">a dashboard</button>
+              <button type="button" class="pill" aria-pressed="false">data quality</button>
+              <button type="button" class="pill" aria-pressed="false">something else</button>
+            </div>
+            <p>
+              You can reach me at
+              <input class="blank blank-email" name="email" type="email" autocomplete="email" aria-label="Your email address" placeholder="your email" />
+            </p>
+            <label class="message">
+              Anything to add? (optional)
+              <textarea name="message" rows="3"></textarea>
+            </label>
+            <div class="form-end">
+              <p id="form-errors" class="form-errors" role="alert"></p>
+              <button type="submit" class="btn btn-solid" id="send">Open in my email app</button>
+              <p id="form-status" class="form-status" role="status"></p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- The footer. Its code is in js/layout.js too -->
+    <footer id="site-footer" class="site-footer"></footer>
+
+    <script src="js/contact.js"></script>
+  </body>
+</html>

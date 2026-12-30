@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ayuba Abdulfattah Aremu | Data Analyst</title>
+    <meta name="description" content="Portfolio of Ayuba Abdulfattah Aremu, a data analyst in Abuja, Nigeria, working in business intelligence, reporting, data quality and data visualisation." />
+    <meta name="author" content="Ayuba Abdulfattah Aremu" />
+    <meta name="theme-color" content="#f6f5f1" />
+
+    <!-- What LinkedIn and WhatsApp show when you share the link.
+         Put your web address in front of images/og.png, for example https://your-site.vercel.app/images/og.png -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ayuba Abdulfattah Aremu | Data Analyst" />
+    <meta property="og:description" content="Portfolio of Ayuba Abdulfattah Aremu, a data analyst in Abuja, Nigeria, working in business intelligence, reporting, data quality and data visualisation." />
+    <meta property="og:image" content="images/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      // Use the saved light or dark theme before the page is drawn, so that it never flashes.
+      document.documentElement.classList.add('js')
+      try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}
+    </script>
+  </head>
+
+  <body data-page="home">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- The menu at the top. It is the same on every page, so its code is in js/layout.js -->
+    <header id="site-header" class="site-header"></header>
+    <script src="data/profile.js"></script>
+    <script src="js/icons.js"></script>
+    <script src="js/layout.js"></script>
+
+    <main id="main">
+      <!-- FIRST SCREEN -->
+      <section class="hero">
+        <div class="hero-text">
+          <h1>
+            <!-- To change the dotted words, change data-text and the text inside the span. -->
+            <span class="hero-dots" id="dot-text" data-text="Hi there,"><span class="sr-only">Hi there,</span></span>
+            <span class="hero-name">I’m Abdooll.</span>
+          </h1>
+          <p class="hero-intro lead">I am a data analyst in Abuja, Nigeria. I turn data into insights, and insights into better decisions.</p>
+          <a class="btn btn-solid" data-resume download><span data-icon="download"></span> Download resume</a>
+          <ul class="profile-links" data-profile-links></ul>
+        </div>
+        <div class="bell-curve" id="bell-curve" aria-hidden="true"></div>
+      </section>
+
+      <!-- FEATURED PROJECTS. The three projects are chosen at the bottom of data/projects.js -->
+      <section class="shell section">
+        <h2 class="headline center">Featured projects</h2>
+        <div class="featured-grid" id="featured"></div>
+        <p class="center featured-all"><a class="btn" href="projects.html">See all projects</a></p>
+      </section>
+    </main>
+
+    <!-- The footer. Its code is in js/layout.js too -->
+    <footer id="site-footer" class="site-footer"></footer>
+
+    <script src="js/helpers.js"></script>
+    <script src="data/projects.js"></script>
+    <script src="js/scrub-chart.js"></script>
+    <script src="js/dot-text.js"></script>
+    <script src="js/home.js"></script>
+  </body>
+</html>

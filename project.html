@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Project | Ayuba Abdulfattah Aremu</title>
+    <meta name="description" content="Portfolio of Ayuba Abdulfattah Aremu, a data analyst in Abuja, Nigeria, working in business intelligence, reporting, data quality and data visualisation." />
+    <meta name="author" content="Ayuba Abdulfattah Aremu" />
+    <meta name="theme-color" content="#f6f5f1" />
+
+    <!-- What LinkedIn and WhatsApp show when you share the link.
+         Put your web address in front of images/og.png, for example https://your-site.vercel.app/images/og.png -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Project | Ayuba Abdulfattah Aremu" />
+    <meta property="og:description" content="Portfolio of Ayuba Abdulfattah Aremu, a data analyst in Abuja, Nigeria, working in business intelligence, reporting, data quality and data visualisation." />
+    <meta property="og:image" content="images/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      // Use the saved light or dark theme before the page is drawn, so that it never flashes.
+      document.documentElement.classList.add('js')
+      try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}
+    </script>
+  </head>
+
+  <body data-page="project">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- The menu at the top. It is the same on every page, so its code is in js/layout.js -->
+    <header id="site-header" class="site-header"></header>
+    <script src="data/profile.js"></script>
+    <script src="js/icons.js"></script>
+    <script src="js/layout.js"></script>
+
+    <main id="main">
+      <!-- One page serves every project. The words come from data/projects.js, and js/project-page.js puts them in place.
+           Change the order of the sections, or a heading, here. It changes for every project. -->
+      <article id="project">
+        <header class="project-header" id="project-header">
+          <div class="shell project-header-inner">
+            <div>
+              <div class="project-meta"><p data-field="industry"></p><span data-field="status"></span></div>
+              <h1 class="project-title" data-field="headline"></h1>
+              <p class="project-subtitle" data-field="title"></p>
+            </div>
+            <div class="project-intro">
+              <div class="project-question">
+                <h2>Business question</h2>
+                <p class="lead" data-field="question"></p>
+                <button type="button" class="btn" id="go-to-dashboard">Go to the dashboard <span data-icon="arrowDown"></span></button>
+              </div>
+              <div class="project-chart" id="project-chart"></div>
+            </div>
+          </div>
+        </header>
+
+        <p class="shell demo-note" id="demo-note"><strong>This is a demonstration project.</strong> The organisation is fictional and the data is synthetic. It shows my approach to this kind of problem and does not describe work for a client or employer.</p>
+
+        <!-- APPROACH -->
+        <section class="shell section">
+          <h2 class="headline">How I approached it</h2>
+          <div class="notes">
+            <div class="notes-tabs scroll-row" id="notes-tabs" role="tablist" aria-label="Project notes"></div>
+            <div class="notes-panel" id="notes-panel" role="tabpanel"></div>
+          </div>
+        </section>
+
+        <!-- GUESS -->
+        <div class="guess-wrap" id="guess"></div>
+
+        <!-- DASHBOARD -->
+        <section class="dashboard-section" id="dashboard">
+          <div class="shell">
+            <h2 class="headline" data-field="dashboardTitle"></h2>
+            <div id="dashboard-body"></div>
+          </div>
+        </section>
+
+        <!-- FINDINGS -->
+        <section class="shell section">
+          <h2 class="headline">What the data says</h2>
+          <ul class="findings" id="findings"></ul>
+        </section>
+
+        <!-- RECOMMENDATIONS -->
+        <section class="band-teal section">
+          <div class="shell">
+            <h2 class="headline">What I would do</h2>
+            <ul class="recommendations" id="recommendations"></ul>
+          </div>
+        </section>
+
+        <!-- NEXT PROJECT -->
+        <a class="next-project" id="next-project"></a>
+      </article>
+
+      <!-- Shown only when the address names a project that does not exist. -->
+      <div class="shell not-found" id="project-missing" hidden>
+        <h1 class="headline">This page does not exist</h1>
+        <p class="lead soft">The address may have changed, or the project may have been replaced with a newer one.</p>
+        <a class="btn btn-solid" href="projects.html">View all projects</a>
+      </div>
+    </main>
+
+    <!-- The footer. Its code is in js/layout.js too -->
+    <footer id="site-footer" class="site-footer"></footer>
+
+    <script src="js/helpers.js"></script>
+    <script src="data/projects.js"></script>
+    <script src="js/scrub-chart.js"></script>
+    <script src="js/charts.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/embed.js"></script>
+    <script src="js/project-page.js"></script>
+  </body>
+</html>
