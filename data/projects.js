@@ -30,7 +30,7 @@ const projects = [
   // -------------------------------------------------------------------------
   {
     slug: 'healthcare-operations',
-    status: 'demo',
+    status: 'personal',
     title: 'Healthcare Operations and Patient Performance Analysis',
     shortTitle: 'Hospital operations',
     industry: 'Healthcare',
@@ -141,7 +141,7 @@ ORDER  BY readmission_pct DESC;`,
   // -------------------------------------------------------------------------
   {
     slug: 'ecommerce-sales',
-    status: 'demo',
+    status: 'personal',
     title: 'E-commerce Sales and Customer Behaviour Analysis',
     shortTitle: 'E-commerce sales',
     industry: 'E-commerce',
@@ -248,7 +248,7 @@ ORDER  BY avg_order_value_k DESC;`,
   // -------------------------------------------------------------------------
   {
     slug: 'logistics-performance',
-    status: 'demo',
+    status: 'personal',
     title: 'Supply Chain and Logistics Performance Analysis',
     shortTitle: 'Delivery performance',
     industry: 'Supply Chain and Logistics',
@@ -355,7 +355,7 @@ ORDER  BY avg_order_value_k DESC;`,
   // -------------------------------------------------------------------------
   {
     slug: 'financial-performance',
-    status: 'demo',
+    status: 'personal',
     title: 'Financial Performance and Expenditure Analysis',
     shortTitle: 'Financial performance',
     industry: 'Finance and Business Operations',
@@ -460,7 +460,7 @@ ORDER  BY avg_order_value_k DESC;`,
   // -------------------------------------------------------------------------
   {
     slug: 'public-health-programme',
-    status: 'demo',
+    status: 'personal',
     title: 'Public Health Programme Performance Analysis',
     shortTitle: 'Programme coverage',
     industry: 'Public Health and Development',
@@ -568,7 +568,7 @@ ORDER  BY coverage_pct;`,
   // -------------------------------------------------------------------------
   {
     slug: 'retail-inventory',
-    status: 'demo',
+    status: 'personal',
     title: 'Retail Sales and Inventory Optimisation',
     shortTitle: 'Retail inventory',
     industry: 'Retail',
