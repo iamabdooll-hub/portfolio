@@ -24,9 +24,11 @@ Edit with [VS Code](https://code.visualstudio.com), save, then refresh the page 
 
 **A colour.** Open `css/style.css`. The first list holds every colour for the light theme and the next one holds the dark theme. For example, `--accent` is the teal of the main button, the links and the dots.
 
+**The highlight on hover.** In `css/style.css`, section 14 lists everything that turns green when you point at it. Delete a line to stop one. Change `--hover` at the top of the file to use another colour.
+
 **The dotted words.** In `index.html`, find `data-text="Hi there,"`. Change it there and in the text beside it. Short words work best.
 
-**A skill.** In `about.html`, copy a line such as `<li data-type="Data analysis">Power Pivot</li>`. Put it under the level that is true for you. `data-type` must match one of the buttons above the list.
+**A tool.** In `about.html`, copy a line such as `<li>Power Pivot</li>` and paste it in the group it belongs to.
 
 **A job or a certificate.** In `about.html`, copy one block from `<li>` to `</li>` in the experience or education list, paste it at the top of that list and change the words.
 
@@ -123,7 +125,7 @@ js/
   dashboard.js       dashboard filters and figures
   charts.js          draws the dashboard charts
   embed.js           Power BI, Tableau and screenshots
-  about.js  contact.js  helpers.js  icons.js
+  contact.js  helpers.js  icons.js
 covers/  dashboards/  images/  fonts/  resume/  templates/
 ```
 

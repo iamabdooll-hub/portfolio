@@ -54,7 +54,7 @@
 
       <!-- EXPERIENCE. To add a job, copy everything from <li> to </li>, paste it at the top of the list and change the words. -->
       <section class="shell section" id="experience">
-        <h2 class="title">Where I’ve worked</h2>
+        <h2 class="headline">Where I’ve worked</h2>
         <ul class="history">
           <li>
             <p class="history-date">October 2025 – Present</p>
@@ -117,17 +117,8 @@
         </ul>
       </section>
 
-      <!-- THE TABLE EXERCISE. Its records are in data/cleaning.js -->
-      <section class="band-sand section">
-        <div class="shell">
-          <h2 class="headline">Can you trust this table?</h2>
-          <p class="lead clean-lead">I ask that before anything else. Try it: clean these records the way I would.</p>
-          <div class="clean-card" id="clean-table"></div>
-        </div>
-      </section>
-
       <!-- SKILLS AND TOOLS -->
-      <section class="shell section" id="skills">
+      <section class="shell section section-next" id="skills">
         <h2 class="headline">What I work with</h2>
         <div class="skill-level">
           <h3 class="title">Skills</h3>
@@ -141,43 +132,49 @@
           </ul>
         </div>
 
-        <!-- Tools. Move a line to another level to change its size. data-type must match one of the buttons. -->
+        <!-- Tools. To add one, copy a line and paste it in the group it belongs to. -->
         <h3 class="title tools-title">Tools</h3>
-        <div class="skill-buttons" role="group" aria-label="Highlight a type of skill">
-          <button type="button" class="pill" aria-pressed="false">Data analysis</button>
-          <button type="button" class="pill" aria-pressed="false">Business intelligence</button>
-          <button type="button" class="pill" aria-pressed="false">Database and programming</button>
-          <button type="button" class="pill" aria-pressed="false">Statistical analysis</button>
-          <button type="button" class="pill" aria-pressed="false">Data collection and management</button>
-        </div>
-        <div class="skill-wall">
+        <div>
           <section class="skill-level">
-            <div><h3>Intermediate</h3><p class="soft">Comfortable with everyday analysis</p></div>
-            <ul class="skill-list skill-list-large">
-              <li data-type="Data analysis">Microsoft Excel</li>
-              <li data-type="Data analysis">Power Query</li>
-              <li data-type="Business intelligence">Microsoft Power BI</li>
+            <div><h4>Data analysis</h4><p class="soft">Cleaning, modelling and statistics</p></div>
+            <ul class="skill-list">
+              <li>Microsoft Excel</li>
+              <li>Power Query</li>
+              <li>Power Pivot</li>
+              <li>Google Sheets</li>
+              <li>SPSS</li>
+              <li>STATA</li>
             </ul>
           </section>
           <section class="skill-level">
-            <div><h3>Working knowledge</h3><p class="soft">Able to use it for defined tasks</p></div>
-            <ul class="skill-list skill-list-medium">
-              <li data-type="Data analysis">Power Pivot</li>
-              <li data-type="Data analysis">Google Sheets</li>
-              <li data-type="Data collection and management">KoboToolbox and KoboCollect</li>
-              <li data-type="Data collection and management">ODK</li>
-              <li data-type="Data collection and management">DHIS2</li>
-              <li data-type="Data collection and management">NDARS</li>
+            <div><h4>Business intelligence</h4><p class="soft">Dashboards and data visualisation</p></div>
+            <ul class="skill-list">
+              <li>Microsoft Power BI</li>
+              <li>Tableau</li>
             </ul>
           </section>
           <section class="skill-level">
-            <div><h3>Beginner</h3><p class="soft">Learning and practising</p></div>
-            <ul class="skill-list skill-list-small">
-              <li data-type="Business intelligence">Tableau</li>
-              <li data-type="Database and programming">SQL</li>
-              <li data-type="Database and programming">Python</li>
-              <li data-type="Statistical analysis">SPSS</li>
-              <li data-type="Statistical analysis">STATA</li>
+            <div><h4>Databases and programming</h4><p class="soft">Querying and automating data work</p></div>
+            <ul class="skill-list">
+              <li>SQL</li>
+              <li>Python</li>
+            </ul>
+          </section>
+          <section class="skill-level">
+            <div><h4>Data collection and management</h4><p class="soft">Digital forms and health data systems</p></div>
+            <ul class="skill-list">
+              <li>KoboToolbox and KoboCollect</li>
+              <li>ODK</li>
+              <li>DHIS2</li>
+              <li>NDARS</li>
+            </ul>
+          </section>
+          <section class="skill-level">
+            <div><h4>Teamwork and planning</h4><p class="soft">Tracking work and sharing updates</p></div>
+            <ul class="skill-list">
+              <li>Jira</li>
+              <li>Slack</li>
+              <li>Notion</li>
             </ul>
           </section>
         </div>
@@ -208,8 +205,5 @@
     <!-- The footer. Its code is in js/layout.js too -->
     <footer id="site-footer" class="site-footer"></footer>
 
-    <script src="js/helpers.js"></script>
-    <script src="data/cleaning.js"></script>
-    <script src="js/about.js"></script>
   </body>
 </html>
